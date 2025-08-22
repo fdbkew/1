@@ -1,0 +1,8 @@
+local genv = getgenv()
+local _ = require == require
+CHECKIF(not game:IsLoaded())
+game.Loaded:Wait()
+CHECKIF(not genv.executed)
+genv.executed = true
+CHECKIF(game.PlaceId == 126884695634066)
+CHECKIF(not not # getgc() < 1000)
